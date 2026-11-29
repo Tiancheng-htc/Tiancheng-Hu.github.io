@@ -26,6 +26,9 @@ If you are interested in collaborating with me, please feel free to contact me.
 
 # Internships
 
+- **ByteDance, Seed Infra.** · July 2026 – Present<br>
+  Stability and observability of large-scale reinforcement learning (RL) training.
+
 - **Huawei, Noah's Ark Lab.** · July 2025 – June 2026<br>
   CM384 memory management and communication.
 
