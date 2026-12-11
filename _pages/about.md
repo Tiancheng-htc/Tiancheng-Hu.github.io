@@ -16,6 +16,7 @@ My research focuses on **GPU cluster systems and efficient AI infrastructure**, 
 - **GPU scheduling and sharing:** microsecond-scale preemption for SLO-oriented GPU sharing ([Hummingbird](https://arxiv.org/abs/2601.04071)).
 - **Heterogeneous GPU computing:** kernel-granularity disaggregation for efficient large-model inference ([FluidGPU](https://arxiv.org/abs/2604.10180), SC 2026).
 - **Communication for AI systems:** fabric-native communication for production supernodes ([StrataCL](https://arxiv.org/abs/2607.26444)).
+- **Serverless LLM serving:** multi-tier lossless-compressed weight loading and cluster scheduling for fast cold starts ([Poppins](https://arxiv.org/abs/2612.15109)).
 - **Efficient LLM and MoE inference:** asynchronous expert execution for MoE prefill ([CascadeEP](https://arxiv.org/abs/2609.33252)), disaggregated indexer-as-a-service for sparse-attention serving ([IndexServe](https://arxiv.org/abs/2611.41127)), position-independent KV caching ([EPIC](https://arxiv.org/abs/2410.15332), ICML 2025), and sparse attention for reasoning and long decoding ([RaaS](https://aclanthology.org/2025.findings-acl.131/), ACL Findings 2025; [Lil](https://aclanthology.org/2026.findings-acl.91/), ACL Findings 2026).
 - **Large-scale RL training stability and observability:** runtime tracing, low-overhead always-on diagnostics, and fault tolerance for large-scale post-training clusters.
 
