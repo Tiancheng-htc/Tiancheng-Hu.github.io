@@ -1,4 +1,4 @@
-See also my [Google Scholar profile]({{ site.author.googlescholar }}) for citation information (`*` denotes co-first author).
+See also my [Google Scholar profile]({{ site.author.googlescholar }}) for citation information.
 
 1. [**FluidGPU: Fine-Grained Kernel Disaggregation for Large Model Inference on Heterogeneous GPUs**](https://arxiv.org/abs/2604.10180)<br>
    **Tiancheng Hu**, Jin Qin, Zheng Wang, Junhao Hu, Yuzheng Wang, Lei Chen, Yizhou Shan, Mingxing Zhang, Ting Cao, Chunwei Xia, Huimin Cui, Tao Xie, Chenxi Wang.<br>
@@ -21,7 +21,7 @@ See also my [Google Scholar profile]({{ site.author.googlescholar }}) for citati
    *The 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis (**ISSTA 2023**, CCF-A)*.
 
 6. [**CascadeEP: Asynchronous Expert Execution for MoE Prefill under Attention Imbalance**](https://arxiv.org/abs/2609.33252)<br>
-   Jin Qin, **Tiancheng Hu**<sup>*</sup>, Shiyan Wang, Junhao Hu, Zexin Jian, Yuzheng Wang, Haoyu Li, Chunwei Xia, Ying Liu, Pixian Zhan, Di Wang, Zhongzhe Hu, Huimin Cui, Tao Xie, Chenxi Wang.<br>
+   Jin Qin, **Tiancheng Hu**<sup>*</sup> (co-first author), Shiyan Wang, Junhao Hu, Zexin Jian, Yuzheng Wang, Haoyu Li, Chunwei Xia, Ying Liu, Pixian Zhan, Di Wang, Zhongzhe Hu, Huimin Cui, Tao Xie, Chenxi Wang.<br>
    *arXiv preprint arXiv:2609.33252*, 2026.
 
 7. [**EPIC: Efficient Position-Independent Caching for Serving Large Language Models**](https://arxiv.org/abs/2410.15332)<br>
