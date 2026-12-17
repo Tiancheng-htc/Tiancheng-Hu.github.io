@@ -46,4 +46,4 @@ See also my [Google Scholar profile]({{ site.author.googlescholar }}) for citati
 
 12. [**ASSERT: Synthesizing Replay-Verified Trajectories with Access Isolation for Software Engineering Agents**](https://openreview.net/forum?id=RODTcb3w1P)<br>
     Zijing Xu, Wenke Lu, **Tiancheng Hu**, Yuling Shi, Yan Wu, Kai Cai.<br>
-    *ICLR 2027 submission* ([OpenReview PDF](https://openreview.net/pdf?id=RODTcb3w1P)).
+    *The 15th International Conference on Learning Representations (**ICLR 2027**, CCF-A)*. [PDF](https://openreview.net/pdf?id=RODTcb3w1P)
