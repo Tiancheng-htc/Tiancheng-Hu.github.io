@@ -22,7 +22,7 @@ See also my [Google Scholar profile]({{ site.author.googlescholar }}) for citati
 
 6. [**CascadeEP: Asynchronous Expert Execution for MoE Prefill under Attention Imbalance**](https://arxiv.org/abs/2609.33252)<br>
    Jin Qin, **Tiancheng Hu**<sup>*</sup> (co-first author), Shiyan Wang, Junhao Hu, Zexin Jian, Yuzheng Wang, Haoyu Li, Chunwei Xia, Ying Liu, Pixian Zhan, Di Wang, Zhongzhe Hu, Huimin Cui, Tao Xie, Chenxi Wang.<br>
-   *arXiv preprint arXiv:2609.33252*, 2026.
+   *The 15th International Conference on Learning Representations (**ICLR 2027**, CCF-A)*.
 
 7. [**EPIC: Efficient Position-Independent Caching for Serving Large Language Models**](https://arxiv.org/abs/2410.15332)<br>
    Junhao Hu, Wenrui Huang, Weidong Wang, Haoyi Wang, **Tiancheng Hu**, Zhang Qin, Hao Feng, Xusheng Chen, Yizhou Shan, Tao Xie.<br>
@@ -42,4 +42,8 @@ See also my [Google Scholar profile]({{ site.author.googlescholar }}) for citati
 
 11. [**IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving**](https://arxiv.org/abs/2611.41127)<br>
     Yuzheng Wang, Yilong Luo, Junhao Hu, **Tiancheng Hu**, Wenbo Wu, Wenpin Jiao, Zhongzhe Hu, Tao Xie.<br>
-    *arXiv preprint arXiv:2611.41127*, 2026.
+    *The 15th International Conference on Learning Representations (**ICLR 2027**, CCF-A)*.
+
+12. [**ASSERT: Synthesizing Replay-Verified Trajectories with Access Isolation for Software Engineering Agents**](https://openreview.net/forum?id=RODTcb3w1P)<br>
+    Zijing Xu, Wenke Lu, **Tiancheng Hu**, Yuling Shi, Yan Wu, Kai Cai.<br>
+    *ICLR 2027 submission* ([OpenReview PDF](https://openreview.net/pdf?id=RODTcb3w1P)).
